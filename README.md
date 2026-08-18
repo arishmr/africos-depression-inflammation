@@ -1,1 +1,1 @@
-# africos-depression-inflammation
+# R code for the AFRICOS depression analysis
